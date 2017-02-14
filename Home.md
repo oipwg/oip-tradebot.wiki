@@ -41,7 +41,7 @@ Eventually we will add a function to have the BTC it receives get sent to its mi
 
 ---
 
-####OIP-compliant Autominer/Tradebot Pool  
+####Pool Historian Messages  
 
 This step is where the TradebotPool's historian function enters the picture by competing to win Florincoin blocks using the hashes provided by Autominer nodes. This function runs on OIP-compliant mining pools. Whenever the pool wins a block, it writes current market data to the block-reward transaction.  
 [Github Sourcecode](https://github.com/oipwg/oip-historian-pool)  
@@ -76,7 +76,7 @@ The takeaway here is that for the above **block**, all miners who contributed wo
 
 ---
 
-####TradebotPoolPayouts  
+####Pool Block-Winnings Payouts  
 *Runs in the pool software*
 
 **description:**
