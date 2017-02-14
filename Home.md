@@ -209,7 +209,7 @@ end if
 
 ---
 
-####CheckAutominerForNextOffer  
+####CheckBlockchainForNextOffer  
 *OIP Daemon hosted/localhost HTTP endpoint*  
 
 **description:**  
