@@ -91,7 +91,7 @@ The takeaway here is that for the above **block**, all miners who contributed wo
 
 when a tradebot pool is sending out payments to the miners who contributed to a winning block, do this:  
 
-**psuedocode:**  
+**pseudocode:**  
 
 loop  
 sendtoaddress "**workerAddress(L)**" **workerPayout(L)** ("","","oip041_tradebotPoolPayout:**block**")  
@@ -150,7 +150,7 @@ also update the field in the database called **offerUSDrunningTotal**:
 * *float* **pubFeeUSD**
 * *float* **pubFeeFlo**
 
-**psuedocode:**
+**pseudocode:**
 
 loop  
 	**minPlay_media(L)** = minPlay of L piece of media in this artifact  
@@ -194,7 +194,7 @@ scan users florincoin wallet for any transactions with "tradebotPoolPayout" in t
 * *boolean* **publisherHasFee** = false
 * *float* **publisherNeededFee** *USD still needed by publisher*  
 
-**psuedocode:**  
+**pseudocode:**  
 
 if **isOpenOffer** = true then  
 *using the OIP Historian Summary function, get the value for **offerUSD** for the provided **block** and store it in the database*  
