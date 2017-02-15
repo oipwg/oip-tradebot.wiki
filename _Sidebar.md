@@ -8,4 +8,4 @@
 1. [DoesPublisherHavePubFeeAlready (JS/FloVault?)](#doespublisherhavepubfeealready)
 1. [CheckBlockchainForNextOffer (OIP Daemon endpoint)](#checkblockchainfornextoffer)
 1. [TradeBot (Python hosted endpoint)](#tradebot)
-1. [IndexClosedTrades (OIP Daemon)](#indexclosedtrades)
+1. [IndexClosedTrades (OIP Daemon parse function)](#indexclosedtrades)
